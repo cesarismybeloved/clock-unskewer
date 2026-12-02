@@ -49,7 +49,7 @@ static int visit(const char *path, const struct stat *sb,
 
 static void print_github(void) {
     const char *pink = clr(PINK), *hot = clr(HOT_PINK);
-    const char *white = clr(WHITE), *reset = clr(RESET);
+    const char *reset = clr(RESET);
 
     printf("%s+", pink);
     for (int i = 0; i < 60; i++) putchar('-');
@@ -61,8 +61,6 @@ static void print_github(void) {
     printf("%s+", pink);
     for (int i = 0; i < 60; i++) putchar('-');
     printf("+%s\n", reset);
-
-    printf("%s%sJust Monika %s♥%s\n", white, "", hot, reset);
 }
 
 int main(int argc, char *argv[]) {
