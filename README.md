@@ -13,3 +13,8 @@ Well, I won't elaborate too much:
 | `make` | GNU Make 3.81+ | Executa o Makefile | Linux: `sudo apt install make` · macOS: vem com Xcode · Termux: `pkg install make` |
 
 Não há bibliotecas externas.
+## No make
+for gcc:
+```gcc -O2 -Wall -Wextra -std=c11 -o clock unskewer.c```
+for clang:
+```clang -O2 -Wall -Wextra -std=c11 -o clock unskewer.c```
