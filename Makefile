@@ -3,14 +3,12 @@ CFLAGS  ?= -O2 -Wall -Wextra -Werror -std=c11
 TARGET   = clock
 SRC      = unskewer.c
 
-# Termux (Android): o prefixo fica dentro do app, sem root
 ifneq ($(wildcard /data/data/com.termux/files/usr),)
 PREFIX ?= /data/data/com.termux/files/usr
 endif
 PREFIX ?= /usr/local
 BINDIR  = $(PREFIX)/bin
 
-# sobe até o diretório existente mais próximo e verifica se é gravável (ou root)
 CAN_WRITE = d="$(DESTDIR)$(BINDIR)"; while [ ! -e "$$d" ]; do d=$$(dirname "$$d"); done; [ -w "$$d" ] || [ "$$(id -u)" -eq 0 ]
 
 .PHONY: all install uninstall clean
